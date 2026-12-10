@@ -66,6 +66,7 @@ const SLIDES: SlideDef[] = [
       "There's something undeniable about the way a wooden roller coaster sounds and feels. It's loud, it rattles, and it feels completely different from a modern steel roller coaster. And that's exactly what makes it so much fun.",
     photo: "/ghostrider-ted-talk/ghostrider-track.jpg",
     steps: 3,
+    contentClassName: "is-hero-points",
     body: ({ step }) => (
       <>
         <div className="gr-words">
@@ -73,6 +74,7 @@ const SLIDES: SlideDef[] = [
             <span
               key={word}
               className={`gr-word${step > i ? " is-shown" : ""}`}
+              style={step > i ? { animationDelay: `${i * 40}ms` } : undefined}
             >
               {word}
             </span>
@@ -93,7 +95,7 @@ const SLIDES: SlideDef[] = [
       "GhostRider takes that experience to another level. It's over 4,500 feet long, 118 feet tall, reaches 56 miles per hour, and packs an incredible amount of airtime into a single ride.",
     photo: "/ghostrider-ted-talk/ghostrider-wide.jpg",
     steps: 4,
-    contentClassName: "is-wide",
+    contentClassName: "is-hero-points",
     body: ({ step }) => (
       <>
         <div className="gr-stats">
@@ -101,6 +103,7 @@ const SLIDES: SlideDef[] = [
             <div
               key={stat.label}
               className={`gr-stat${step > i ? " is-shown" : ""}`}
+              style={step > i ? { animationDelay: `${i * 40}ms` } : undefined}
             >
               <strong>{stat.value}</strong>
               <span>{stat.label}</span>
@@ -177,22 +180,13 @@ const SLIDES: SlideDef[] = [
     ),
   },
   {
-    id: "verdict",
-    eyebrow: "Final verdict",
-    title: "Wood. Gravity. Perfection.",
-    subtitle: "GhostRider: The Greatest Wooden Roller Coaster of All Time.*",
-    support: "Thank you for coming to my TED Talk.",
+    id: "thanks",
+    title: "Thank you for coming to my 90-second TED Talk.",
+    support: "Now go ride some wood.",
     notes:
       "And that is why I believe GhostRider is the greatest wooden roller coaster of all time. Thank you for coming to my TED Talk.",
-    photo: "/ghostrider-ted-talk/ghostrider-structure.jpg",
-    photoClassName: "is-center-dark",
+    photoClassName: "is-thanks",
     contentClassName: "is-center",
-    body: () => (
-      <p className="gr-disclaimer">
-        *According to Geoffrey Crawford, the world&apos;s leading expert on
-        Geoffrey Crawford&apos;s opinions.
-      </p>
-    ),
   },
 ];
 
@@ -317,9 +311,11 @@ export function GhostRiderTedTalkPresentation() {
                 className={`gr-slide${active ? " is-active" : ""}`}
                 aria-hidden={!active}
               >
-                {s.photo ? (
+                {s.photo || s.photoClassName ? (
                   <div
-                    className={`gr-photo${s.photoClassName ? ` ${s.photoClassName}` : ""}`}
+                    className={`gr-photo${s.photo ? " is-motion" : ""}${
+                      s.photoClassName ? ` ${s.photoClassName}` : ""
+                    }`}
                     style={photoStyle}
                     role="img"
                     aria-label=""
