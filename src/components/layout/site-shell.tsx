@@ -8,7 +8,12 @@ import { Footer } from "@/components/layout/footer";
  * Standalone product and POC routes render without the main site header and
  * footer, so a campaign page can stay focused on one action.
  */
-const STANDALONE_PREFIXES = ["/poc-apogp", "/first-lead-campaign", "/first-5-chatgpt-tasks"];
+const STANDALONE_PREFIXES = [
+  "/poc-apogp",
+  "/first-lead-campaign",
+  "/first-5-chatgpt-tasks",
+  "/ghostrider-ted-talk",
+];
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
