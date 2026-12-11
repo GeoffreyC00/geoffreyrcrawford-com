@@ -12,6 +12,11 @@ Photographs via Wikimedia Commons. Presentation uses resized copies for performa
 | `silver-comet.jpg` | [Devil's Hole and Silver Comet…](https://commons.wikimedia.org/wiki/File:Devil%27s_Hole_and_Silver_Comet_at_Martin%27s_Fantasy_Island.jpg) | Fantasy Island / Grand Island |
 | `silver-comet-station.jpg` | [Silver comet station.jpg](https://commons.wikimedia.org/wiki/File:Silver_comet_station.jpg) | see Commons |
 | `darien-ride-of-steel.jpg` | [Ride of Steel lift hill (Darien Lake).JPG](https://commons.wikimedia.org/wiki/File:Ride_of_Steel_lift_hill_(Darien_Lake).JPG) | Zotdragon · CC BY-SA 3.0 · Superman: Ride of Steel / Ride of Steel at Six Flags Darien Lake |
+| `compare-fast-furious.jpg` | [Fast & Furious Hollywood Drift (Universal Studios Hollywood) 1.jpg](https://commons.wikimedia.org/wiki/File:Fast_%26_Furious_Hollywood_Drift_(Universal_Studios_Hollywood)_1.jpg) | Commons · Fast & Furious: Hollywood Drift |
+| `compare-velocicoaster.jpg` | [VelociCoaster 1.jpg](https://commons.wikimedia.org/wiki/File:VelociCoaster_1.jpg) | Commons · Jurassic World VelociCoaster |
+| `compare-hulk.jpg` | [Hulk Coaster - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Hulk_Coaster_-_panoramio.jpg) | Commons · The Incredible Hulk Coaster |
+| `compare-millennium-force.jpg` | [Millennium Force (Cedar Point) 08.jpg](https://commons.wikimedia.org/wiki/File:Millennium_Force_(Cedar_Point)_08.jpg) | Commons · Millennium Force, Cedar Point |
+| `compare-twisted-colossus.jpg` | [Twisted Colossus 4.jpg](https://commons.wikimedia.org/wiki/File:Twisted_Colossus_4.jpg) | Commons · Twisted Colossus (also shows Goliath / Superman tower at Magic Mountain) |
 
 ## Verified ride statistics (GhostRider)
 
