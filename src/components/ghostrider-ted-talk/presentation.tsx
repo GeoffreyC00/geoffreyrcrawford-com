@@ -43,6 +43,34 @@ const STATS_SECONDARY = [
   { value: "1998", label: "opened" },
 ] as const;
 
+const COMPARE_RIDES = [
+  {
+    name: "Fast & Furious",
+    place: "Universal Hollywood",
+    photo: "/ghostrider-ted-talk/compare-fast-furious.jpg",
+  },
+  {
+    name: "VelociCoaster",
+    place: "Islands of Adventure",
+    photo: "/ghostrider-ted-talk/compare-velocicoaster.jpg",
+  },
+  {
+    name: "The Hulk",
+    place: "Islands of Adventure",
+    photo: "/ghostrider-ted-talk/compare-hulk.jpg",
+  },
+  {
+    name: "Millennium Force",
+    place: "Cedar Point",
+    photo: "/ghostrider-ted-talk/compare-millennium-force.jpg",
+  },
+  {
+    name: "Twisted Colossus",
+    place: "Magic Mountain",
+    photo: "/ghostrider-ted-talk/compare-twisted-colossus.jpg",
+  },
+] as const;
+
 const SLIDES: SlideDef[] = [
   {
     id: "opening",
@@ -162,6 +190,41 @@ const SLIDES: SlideDef[] = [
           {" · Brake removal: Wikipedia / Amusement Today reporting"}
         </p>
       </>
+    ),
+  },
+  {
+    id: "compare",
+    eyebrow: "Comparative study",
+    title: "I've Compared It to the Big Ones.",
+    support:
+      "Fast & Furious, VelociCoaster, The Hulk, Cedar Point, Magic Mountain… and I keep coming back to wood.",
+    notes:
+      "I've compared GhostRider to other big rides — Fast & Furious, VelociCoaster, The Hulk, the major coasters at Cedar Point, and rides at Magic Mountain. They're all incredible. And I still think GhostRider is the greatest wooden roller coaster of all time.",
+    photo: "/ghostrider-ted-talk/ghostrider-wide.jpg",
+    photoClassName: "is-center-dark",
+    steps: 5,
+    contentClassName: "is-compare",
+    body: ({ step }) => (
+      <div className="gr-compare">
+        {COMPARE_RIDES.map((ride, i) => (
+          <figure
+            key={ride.name}
+            className={`gr-compare-card${step > i ? " is-shown" : ""}`}
+            style={step > i ? { animationDelay: `${i * 45}ms` } : undefined}
+          >
+            <div
+              className="gr-compare-photo"
+              style={{ backgroundImage: `url(${ride.photo})` }}
+              role="img"
+              aria-label={ride.name}
+            />
+            <figcaption>
+              <strong>{ride.name}</strong>
+              <span>{ride.place}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
     ),
   },
   {
@@ -309,10 +372,14 @@ export function GhostRiderTedTalkPresentation() {
   }, [goNext, goPrev, restart, toggleFullscreen]);
 
   useEffect(() => {
+    const urls = new Set<string>();
     for (const s of SLIDES) {
-      if (!s.photo) continue;
+      if (s.photo) urls.add(s.photo);
+    }
+    for (const ride of COMPARE_RIDES) urls.add(ride.photo);
+    for (const src of urls) {
       const img = new Image();
-      img.src = s.photo;
+      img.src = src;
     }
   }, []);
 
