@@ -36,6 +36,13 @@ const STATS = [
   { value: "14", label: "airtime points" },
 ] as const;
 
+const STATS_SECONDARY = [
+  { value: "108 ft", label: "first drop" },
+  { value: "3.1 G", label: "peak force" },
+  { value: "2:40", label: "ride duration" },
+  { value: "1998", label: "opened" },
+] as const;
+
 const SLIDES: SlideDef[] = [
   {
     id: "opening",
@@ -49,12 +56,22 @@ const SLIDES: SlideDef[] = [
     photo: "/ghostrider-ted-talk/ghostrider-structure.jpg",
   },
   {
-    id: "buffalo",
+    id: "darien",
     eyebrow: "Origin story",
+    title: "I Wasn't Always a Roller Coaster Enthusiast.",
+    subtitle: "Six Flags Darien Lake",
+    support: "Western New York · Where it all began.",
+    notes:
+      "Growing up in Buffalo, we would go to Six Flags Darien Lake. But rides like Superman were absolutely terrifying to me as a kid. I was way too scared to get on them, so naturally, I gravitated toward wooden roller coasters.",
+    photo: "/ghostrider-ted-talk/darien-ride-of-steel.jpg",
+  },
+  {
+    id: "buffalo",
+    eyebrow: "Wooden beginnings",
     title: "It Started in Buffalo.",
     subtitle: "Silver Comet — Grand Island, New York",
     notes:
-      "Growing up in Buffalo, my first wooden roller coaster was the Silver Comet on Grand Island. And ever since then, I've absolutely loved wooden roller coasters.",
+      "And that's where my love for wooden roller coasters really started — riding the Silver Comet on Grand Island.",
     photo: "/ghostrider-ted-talk/silver-comet.jpg",
   },
   {
@@ -90,12 +107,13 @@ const SLIDES: SlideDef[] = [
     id: "monster",
     eyebrow: "Enter GhostRider",
     title: "An Absolute Monster.",
-    support: "One of the most impressive wooden roller coasters on the West Coast.",
+    support:
+      "The longest, tallest, and fastest wooden roller coaster on the West Coast.",
     notes:
-      "GhostRider takes that experience to another level. It's over 4,500 feet long, 118 feet tall, reaches 56 miles per hour, and packs an incredible amount of airtime into a single ride.",
+      "GhostRider takes everything I love about wooden roller coasters to another level. It's over 4,500 feet long, reaches 56 miles per hour, and has 14 airtime points. It's actually the longest, tallest, and fastest wooden roller coaster on the West Coast.",
     photo: "/ghostrider-ted-talk/ghostrider-wide.jpg",
     steps: 4,
-    contentClassName: "is-hero-points",
+    contentClassName: "is-hero-points is-spec-sheet",
     body: ({ step }) => (
       <>
         <div className="gr-stats">
@@ -110,6 +128,20 @@ const SLIDES: SlideDef[] = [
             </div>
           ))}
         </div>
+        <div className="gr-stats-secondary">
+          {STATS_SECONDARY.map((stat) => (
+            <div key={stat.label} className="gr-stat-secondary">
+              <strong>{stat.value}</strong>
+              <span>{stat.label}</span>
+            </div>
+          ))}
+        </div>
+        {step >= 4 ? (
+          <p className="gr-history">
+            2016 restoration: new trains, replacement wooden track, and the
+            mid-course brake run removed so it keeps its momentum.
+          </p>
+        ) : null}
         <p className="gr-sources">
           Specs:{" "}
           <a
@@ -119,7 +151,7 @@ const SLIDES: SlideDef[] = [
           >
             RCDB
           </a>
-          {" · "}
+          {" · West Coast claim + 2016 refurb: "}
           <a
             href="https://www.sixflags.com/knotts/attractions/ghostrider"
             target="_blank"
@@ -127,8 +159,7 @@ const SLIDES: SlideDef[] = [
           >
             Knott&apos;s / Six Flags
           </a>
-          {" · "}
-          14 airtime points (RCDB)
+          {" · Brake removal: Wikipedia / Amusement Today reporting"}
         </p>
       </>
     ),
