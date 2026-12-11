@@ -60,15 +60,15 @@ const SLIDES: SlideDef[] = [
     ),
     body: () => (
       <div className="co-stats">
-        <div className="co-stat">
+        <div className="co-stat is-shown">
           <strong>6,333</strong>
           <span>3D-printed faces</span>
         </div>
-        <div className="co-stat">
+        <div className="co-stat is-shown">
           <strong>~207,000</strong>
           <span>expression combinations</span>
         </div>
-        <div className="co-stat">
+        <div className="co-stat is-shown">
           <strong>90–100 sec</strong>
           <span>finished film per week</span>
         </div>
