@@ -215,32 +215,37 @@ const SLIDES: SlideDef[] = [
       "Fast & Furious, VelociCoaster, The Hulk, Cedar Point, Magic Mountain… and I keep coming back to wood.",
     notes:
       "I've compared GhostRider to other big rides — Fast & Furious, VelociCoaster, The Hulk, the major coasters at Cedar Point, and rides at Magic Mountain. They're all incredible. And I still think GhostRider is the greatest wooden roller coaster of all time.",
-    photo: "/ghostrider-ted-talk/ghostrider-wide.jpg",
-    photoClassName: "is-center-dark",
     steps: 5,
     contentClassName: "is-compare",
-    body: ({ step }) => (
-      <div className="gr-compare">
-        {COMPARE_RIDES.map((ride, i) => (
-          <figure
-            key={ride.name}
-            className={`gr-compare-card${step > i ? " is-shown" : ""}`}
-            style={step > i ? { animationDelay: `${i * 45}ms` } : undefined}
-          >
+    visual: ({ step }) => {
+      const activeIdx =
+        step > 0 ? Math.min(step, COMPARE_RIDES.length) - 1 : -1;
+      return (
+        <div className="gr-compare-bleed">
+          {COMPARE_RIDES.map((ride, i) => (
             <div
-              className="gr-compare-photo"
+              key={ride.name}
+              className={`gr-compare-bleed-photo${
+                i === activeIdx ? " is-active" : ""
+              }${step === 0 && i === 0 ? " is-preview" : ""}`}
               style={{ backgroundImage: `url(${ride.photo})` }}
               role="img"
               aria-label={ride.name}
             />
-            <figcaption>
-              <strong>{ride.name}</strong>
-              <span>{ride.place}</span>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
-    ),
+          ))}
+        </div>
+      );
+    },
+    body: ({ step }) => {
+      if (step <= 0) return null;
+      const ride = COMPARE_RIDES[Math.min(step, COMPARE_RIDES.length) - 1]!;
+      return (
+        <div className="gr-compare-caption">
+          <strong>{ride.name}</strong>
+          <span>{ride.place}</span>
+        </div>
+      );
+    },
   },
   {
     id: "wait",
