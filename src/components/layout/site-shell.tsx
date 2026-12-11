@@ -13,6 +13,7 @@ const STANDALONE_PREFIXES = [
   "/first-lead-campaign",
   "/first-5-chatgpt-tasks",
   "/ghostrider-ted-talk",
+  "/coraline-ted-talk",
 ];
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
