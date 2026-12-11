@@ -105,25 +105,12 @@ const SLIDES: SlideDef[] = [
     support: "What we want isn't always what we need.",
     notes:
       "The movie also teaches an interesting lesson about gratitude. Coraline discovers a world where everything seems better, but eventually realizes that her imperfect real life is worth protecting.",
-    contentClassName: "is-wide is-split-copy",
+    photo: "/coraline-ted-talk/03-dual-worlds.jpg",
+    contentClassName: "is-wide",
     visual: () => (
-      <div className="co-split" aria-hidden="true">
-        <div
-          className="co-split-pane"
-          style={{
-            backgroundImage: "url(/coraline-ted-talk/04-pink-palace-concept.jpg)",
-          }}
-        >
-          <span>Real world</span>
-        </div>
-        <div
-          className="co-split-pane is-other"
-          style={{
-            backgroundImage: "url(/coraline-ted-talk/04-other-garden.jpg)",
-          }}
-        >
-          <span>Other World</span>
-        </div>
+      <div className="co-world-labels" aria-hidden="true">
+        <span>Real world</span>
+        <span>Other World</span>
       </div>
     ),
   },
