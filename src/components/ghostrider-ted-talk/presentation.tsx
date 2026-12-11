@@ -193,6 +193,21 @@ const SLIDES: SlideDef[] = [
     ),
   },
   {
+    id: "airtime",
+    eyebrow: "Applied physics",
+    title: "The Best Part? Airtime.",
+    support: "That feeling when your body lifts out of your seat.",
+    notes:
+      "One of the best parts of any roller coaster is something called airtime. That's the feeling of lifting out of your seat as you go over a hill. GhostRider has a ton of it, which is one of the reasons the ride is so much fun.",
+    photo: "/ghostrider-ted-talk/ghostrider-detail.jpg",
+    visual: ({ step }) => (
+      <div className="gr-diagram">
+        <AirtimeDiagram animate={step >= 1} />
+      </div>
+    ),
+    steps: 1,
+  },
+  {
     id: "compare",
     eyebrow: "Comparative study",
     title: "I've Compared It to the Big Ones.",
@@ -226,21 +241,6 @@ const SLIDES: SlideDef[] = [
         ))}
       </div>
     ),
-  },
-  {
-    id: "airtime",
-    eyebrow: "Applied physics",
-    title: "The Best Part? Airtime.",
-    support: "That feeling when your body lifts out of your seat.",
-    notes:
-      "One of the best parts of any roller coaster is something called airtime. That's the feeling of lifting out of your seat as you go over a hill. GhostRider has a ton of it, which is one of the reasons the ride is so much fun.",
-    photo: "/ghostrider-ted-talk/ghostrider-detail.jpg",
-    visual: ({ step }) => (
-      <div className="gr-diagram">
-        <AirtimeDiagram animate={step >= 1} />
-      </div>
-    ),
-    steps: 1,
   },
   {
     id: "wait",
