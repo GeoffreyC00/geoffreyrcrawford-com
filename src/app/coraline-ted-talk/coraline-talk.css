@@ -183,7 +183,7 @@
 .co-title {
   margin: 0;
   font-family: var(--font-co-display), ui-serif, Georgia, serif;
-  font-size: clamp(1.65rem, 4.4vw, 3.45rem);
+  font-size: clamp(1.85rem, 4.8vw, 3.75rem);
   line-height: 1.05;
   letter-spacing: -0.02em;
   color: var(--co-cream);
@@ -646,5 +646,28 @@
   .co-mood span.is-shown {
     opacity: 1;
     transform: none;
+  }
+}
+
+
+.co-inset {
+  position: absolute;
+  right: clamp(1rem, 3vw, 2rem);
+  bottom: clamp(4.8rem, 10vh, 6.5rem);
+  width: min(28%, 15rem);
+  aspect-ratio: 1;
+  border-radius: 1rem;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(240, 196, 92, 0.4);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  z-index: 2;
+  animation: co-pop-in 520ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+@media (max-width: 700px) {
+  .co-inset {
+    width: min(34%, 8.5rem);
+    bottom: 5.4rem;
   }
 }

@@ -21,56 +21,76 @@ type SlideDef = {
   contentClassName?: string;
   photo?: string;
   photoClassName?: string;
+  visual?: (ctx: { step: number }) => ReactNode;
   body?: (ctx: { step: number }) => ReactNode;
 };
 
-const MOOD = ["Atmosphere.", "Curiosity.", "Suspense."] as const;
+const SPOOKY = ["Lighting.", "Atmosphere.", "Suspense."] as const;
+const HERO = ["Ordinary.", "Vulnerable.", "Determined."] as const;
+const BIAS = ["Extensive research.", "Collectibles.", "Permanent commitment."] as const;
 
 const SLIDES: SlideDef[] = [
   {
     id: "why",
     eyebrow: "A completely unnecessary TED Talk",
     title: "Why Coraline Is One of the Greatest Animated Movies Ever Made.",
-    subtitle: "And what it gets right about being brave.",
+    subtitle: "2009 · PG · Stop-Motion Animation · LAIKA",
     support: "Presented by Geoffrey Crawford",
     notes:
-      "Today, I'm going to talk about one of my absolute favorite movies, Coraline, and why I think it's one of the best introductions to spooky movies for kids who are ready for them.",
-    photo: "/coraline-ted-talk/hero-atmosphere.jpg",
+      "Today, I'm going to talk about one of my absolute favorite movies, Coraline, and why I think it's such a great introduction to spooky storytelling.",
+    photo: "/coraline-ted-talk/01-coraline-raincoat.jpg",
   },
   {
-    id: "handmade",
-    eyebrow: "Stop-motion",
+    id: "detail",
+    eyebrow: "Stop-motion craft",
     title: "An Entire World, Built by Hand.",
-    support: "Physical puppets. Miniature sets. Frame-by-frame animation.",
     notes:
-      "First of all, the animation is incredible. It's stop-motion, meaning artists physically move puppets and photograph them frame by frame. The amount of detail that goes into creating these miniature worlds is absolutely ridiculous.",
-    photo: "/coraline-ted-talk/laika-faces-paranorman.jpg",
+      "First, the animation is incredible. It's stop-motion, meaning artists physically move puppets and photograph them frame by frame. They created over 6,000 faces, allowing for approximately 207,000 expression combinations.",
+    photo: "/coraline-ted-talk/02-garden-bts.jpg",
+    contentClassName: "is-wide",
+    visual: () => (
+      <div
+        className="co-inset"
+        style={{
+          backgroundImage: "url(/coraline-ted-talk/02-replacement-faces.jpg)",
+        }}
+        role="img"
+        aria-label="LAIKA replacement face plates from Coraline"
+      />
+    ),
     body: () => (
-      <div className="co-fact">
-        <strong>6,333 printed faces. ~207,000 expressions.</strong>
-        <span>
-          Coraline pioneered 3D-printed replacement faces in stop-motion
-          (LAIKA · Hollywood Reporter). Exhibit photo of LAIKA face plates.
-        </span>
+      <div className="co-stats">
+        <div className="co-stat">
+          <strong>6,333</strong>
+          <span>3D-printed faces</span>
+        </div>
+        <div className="co-stat">
+          <strong>~207,000</strong>
+          <span>expression combinations</span>
+        </div>
+        <div className="co-stat">
+          <strong>90–100 sec</strong>
+          <span>finished film per week</span>
+        </div>
       </div>
     ),
   },
   {
     id: "spooky",
     eyebrow: "Story craft",
-    title: "Spooky Doesn't Have to Mean Graphic.",
-    support: "Atmosphere. Curiosity. Suspense.",
+    title: "You Don't Need Graphic Violence to Create Fear.",
     notes:
-      "What I love about this style of movie is that it creates suspense through atmosphere, music, and curiosity. It doesn't need graphic violence to make you feel like something isn't quite right.",
-    photo: "/coraline-ted-talk/atmosphere-split.jpg",
+      "What I love about spooky movies like this is that they create fear through atmosphere, curiosity, and suspense. Even something familiar can become unsettling when you change the way it's presented.",
+    photo: "/coraline-ted-talk/03-dual-worlds.jpg",
     steps: 3,
+    contentClassName: "is-hero-points",
     body: ({ step }) => (
       <div className="co-mood">
-        {MOOD.map((word, i) => (
+        {SPOOKY.map((word, i) => (
           <span
             key={word}
             className={step > i ? "is-shown" : undefined}
-            style={step > i ? { animationDelay: `${i * 50}ms` } : undefined}
+            style={step > i ? { animationDelay: `${i * 45}ms` } : undefined}
           >
             {word}
           </span>
@@ -79,26 +99,54 @@ const SLIDES: SlideDef[] = [
     ),
   },
   {
-    id: "brave",
-    eyebrow: "The hero",
-    title: "My Favorite Kind of Hero.",
+    id: "perfection",
+    eyebrow: "The other world",
+    title: "Not Everything That Looks Perfect Is Good.",
+    support: "What we want isn't always what we need.",
     notes:
-      "But the biggest reason I love this movie is Coraline herself. She's not a superhero. She's genuinely scared, and she has to go through some really difficult things. But she chooses to face her fears anyway, and ultimately defeats the villain. That's my favorite kind of character.",
-    photo: "/coraline-ted-talk/brave-coraline-cosplay.jpg",
-    photoClassName: "is-portrait",
-    steps: 2,
+      "The movie also teaches an interesting lesson about gratitude. Coraline discovers a world where everything seems better, but eventually realizes that her imperfect real life is worth protecting.",
+    contentClassName: "is-wide is-split-copy",
+    visual: () => (
+      <div className="co-split" aria-hidden="true">
+        <div
+          className="co-split-pane"
+          style={{
+            backgroundImage: "url(/coraline-ted-talk/04-pink-palace-concept.jpg)",
+          }}
+        >
+          <span>Real world</span>
+        </div>
+        <div
+          className="co-split-pane is-other"
+          style={{
+            backgroundImage: "url(/coraline-ted-talk/04-other-garden.jpg)",
+          }}
+        >
+          <span>Other World</span>
+        </div>
+      </div>
+    ),
+  },
+  {
+    id: "hero",
+    eyebrow: "The hero",
+    title: "No Superpowers. Just Courage.",
+    notes:
+      "But my absolute favorite aspect of this movie is the main character. She's not a superhero. She's an ordinary kid who finds herself in an extraordinary situation. She's genuinely scared, but she chooses to face her fears anyway.",
+    photo: "/coraline-ted-talk/05-coraline-determined.jpg",
+    steps: 3,
     contentClassName: "is-hero-points",
     body: ({ step }) => (
-      <div className="co-brave">
-        <p className={`co-brave-line${step > 0 ? " is-shown" : ""}`}>
-          She&apos;s Scared.
-        </p>
-        <p
-          className={`co-brave-line${step > 1 ? " is-shown" : ""}`}
-          style={step > 1 ? { animationDelay: "40ms" } : undefined}
-        >
-          She&apos;s Still Brave.
-        </p>
+      <div className="co-mood">
+        {HERO.map((word, i) => (
+          <span
+            key={word}
+            className={step > i ? "is-shown" : undefined}
+            style={step > i ? { animationDelay: `${i * 45}ms` } : undefined}
+          >
+            {word}
+          </span>
+        ))}
       </div>
     ),
   },
@@ -106,13 +154,38 @@ const SLIDES: SlideDef[] = [
     id: "lesson",
     eyebrow: "The takeaway",
     title: "Being Brave Doesn't Mean You're Not Scared.",
-    support: "It means choosing to move forward despite your fear.",
+    support: "Fear and courage can coexist.",
     notes:
-      "And I think that's such a great lesson to show kids. You don't have to be fearless to be brave. You can be scared and still overcome something difficult. And if you're wondering how much I love this movie, I actually have a tattoo dedicated to it. So clearly, I'm a completely unbiased source.",
-    photo: "/coraline-ted-talk/closing-stars.jpg",
+      "And that's what I think makes this such a great story for younger audiences who are ready for spooky movies. She doesn't have to become fearless to defeat the villain. She can be scared and still be brave.",
+    photo: "/coraline-ted-talk/06-cherry-blossoms-bts.jpg",
+    photoClassName: "is-center-dark is-portrait",
+    contentClassName: "is-center",
+  },
+  {
+    id: "bias",
+    eyebrow: "Full disclosure",
+    title: "Am I Slightly Biased?",
+    notes:
+      "And if you're wondering how much I love this movie, I actually own collectibles and have a tattoo dedicated to it. So clearly, I'm a completely unbiased source. Thank you for coming to my TED Talk.",
+    photo: "/coraline-ted-talk/07-laika-figurine.jpg",
     photoClassName: "is-center-dark",
     contentClassName: "is-center",
-    body: () => <p className="co-thanks">Thank you for coming to my TED Talk.</p>,
+    steps: 1,
+    body: ({ step }) => (
+      <>
+        <p className={`co-reveal${step > 0 ? " is-shown" : ""}`}>Absolutely.</p>
+        {step > 0 ? (
+          <div className="co-bias-list">
+            {BIAS.map((item) => (
+              <span key={item}>{item}</span>
+            ))}
+          </div>
+        ) : null}
+        {step > 0 ? (
+          <p className="co-thanks">Thank you for coming to my TED Talk.</p>
+        ) : null}
+      </>
+    ),
   },
 ];
 
@@ -205,9 +278,18 @@ export function CoralineTedTalkPresentation() {
 
   useEffect(() => {
     for (const s of SLIDES) {
-      if (!s.photo) continue;
+      if (s.photo) {
+        const img = new Image();
+        img.src = s.photo;
+      }
+    }
+    for (const src of [
+      "/coraline-ted-talk/04-pink-palace-concept.jpg",
+      "/coraline-ted-talk/04-other-garden.jpg",
+      "/coraline-ted-talk/02-replacement-faces.jpg",
+    ]) {
       const img = new Image();
-      img.src = s.photo;
+      img.src = src;
     }
   }, []);
 
@@ -247,6 +329,7 @@ export function CoralineTedTalkPresentation() {
                     aria-label=""
                   />
                 ) : null}
+                {active && s.visual ? s.visual({ step }) : null}
                 <div
                   className={`co-content${
                     s.contentClassName ? ` ${s.contentClassName}` : ""
@@ -257,7 +340,7 @@ export function CoralineTedTalkPresentation() {
                   {s.subtitle ? <p className="co-subtitle">{s.subtitle}</p> : null}
                   {s.support ? <p className="co-support">{s.support}</p> : null}
                   {active && s.body ? s.body({ step }) : null}
-                  {active && isLast ? (
+                  {active && isLast && step >= maxStep ? (
                     <div style={{ marginTop: "1.25rem" }}>
                       <button type="button" className="co-btn" onClick={restart}>
                         Restart
