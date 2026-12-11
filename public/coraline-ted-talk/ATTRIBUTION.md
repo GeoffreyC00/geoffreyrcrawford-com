@@ -1,26 +1,46 @@
-# Coraline TED Talk — image attribution & verified facts
+# Coraline TED Talk — image attribution, fair use, and verified facts
 
-## Images
+## Fair-use / source rationale
 
-| File | Source | License | Notes |
+This page is a personal, noncommercial, educational presentation for an internal company retreat.
+It comments on and analyzes the filmmaking and themes of *Coraline* (2009).
+
+Where copyrighted promotional or production images appear:
+
+- They were obtained from **publicly available** Focus Features editorial pages and the official **LAIKA Hidden Worlds** exhibition site (no DRM bypass, paywall, or restricted login).
+- Only a **limited number** of images are used — the minimum needed to identify the film, illustrate production craft, and support educational commentary.
+- Images are **transformed** into a keyed presentation context (cropped/resized, overlaid with original commentary typography, sequenced for criticism/education).
+- The presentation is **unlisted** (`noindex, nofollow`), not sold, and not used to promote a competing commercial product.
+- Noncommercial intent alone is **not** treated as automatic permission; each image is attributed below with source and purpose.
+
+If a rights holder objects, images will be removed promptly.
+
+## Images used on slides
+
+| File | Source | Rights note | Slide purpose |
 |---|---|---|---|
-| `hero-atmosphere.jpg` | Original generated atmosphere | Original | Whimsical midnight garden set — **not** a Coraline movie still |
-| `laika-faces-paranorman.jpg` | [File:ParaNorman, Norman's faces, 3D printer.jpg](https://commons.wikimedia.org/wiki/File:ParaNorman,_Norman%27s_faces,_3D_printer.jpg) · Jane Rahman / Flickr | CC BY 2.0 | LAIKA exhibition photo of 3D-printed replacement faces (ParaNorman). Used to illustrate the face-replacement technology LAIKA pioneered on *Coraline*. |
-| `atmosphere-split.jpg` | Original generated atmosphere | Original | Ordinary vs mysterious lighting — **not** a movie still |
-| `brave-coraline-cosplay.jpg` | [File:Wintercon 2016 Cosplay of Coraline Jones.jpg](https://commons.wikimedia.org/wiki/File:Wintercon_2016_Cosplay_of_Coraline_Jones.jpg) · Rich.S. / Flickr | CC BY 2.0 | Fan cosplay of Coraline (yellow raincoat). **Not** an official movie frame. |
-| `closing-stars.jpg` | Original generated atmosphere | Original | Soft closing night sky — **not** a movie still |
-| `laika-studio.jpg` | [File:Laika studio - Hillsboro, Oregon.JPG](https://commons.wikimedia.org/wiki/File:Laika_studio_-_Hillsboro,_Oregon.JPG) · M.O. Stevens | CC BY-SA 3.0 | LAIKA studio exterior, Hillsboro, Oregon (reference / unused alternate) |
-| `faces-workshop-original.jpg` | Original generated workshop still | Original | Illustrative craft-table faces — **not** production photography |
+| `01-coraline-raincoat.jpg` | [LAIKA Hidden Worlds — Coraline](https://www.laikahiddenworlds.com/coraline) (`coraline_face_expressions_1`) | © LAIKA / Focus Features promotional/exhibition asset; fair-use educational commentary | Identify Coraline (yellow raincoat, blue hair) |
+| `02-garden-bts.jpg` | LAIKA Hidden Worlds (`coraline_magic_garden_bts`) | Same | Show handmade miniature set craft at human scale |
+| `02-replacement-faces.jpg` | LAIKA Hidden Worlds (`coraline_cor_and_mother_replacement_faces`) | Same | Visualize 3D-printed replacement faces (supporting asset) |
+| `02-puppet-animation.jpg` | LAIKA Hidden Worlds (`coraline_puppet_animation`) | Same | Stop-motion process (supporting asset) |
+| `02-focus-bts-blossoms.jpg` | [Focus Features — Coraline eighth anniversary](https://www.focusfeatures.com/article/coraline_2017_eighth-anniversary) | Focus Features hosted promotional/production photo | Alternate BTS craft image |
+| `03-dual-worlds.jpg` | Focus Features anniversary article hero | Focus Features hosted promotional art © LAIKA | Atmosphere / dual-world lighting commentary |
+| `04-pink-palace-concept.jpg` | LAIKA Hidden Worlds (`coraline_concept_art_pink_palace_0`) | Exhibition concept art © LAIKA | “Real world” side of perfection lesson |
+| `04-other-garden.jpg` | LAIKA Hidden Worlds (`coraline_magic_garden_1`) | Exhibition still © LAIKA | “Other World” side of perfection lesson |
+| `05-coraline-determined.jpg` | Crop of Focus Features dual-world hero | Same as `03-dual-worlds.jpg` | Courage / determined Coraline |
+| `06-cherry-blossoms-bts.jpg` | LAIKA Hidden Worlds (`coraline_popcorn_cherry_blossoms`) | Exhibition BTS © LAIKA | Strong closing visual of courage + craft |
+| `07-laika-figurine.jpg` | [Official LAIKA Shop product photo](https://shop.laika.com/products/coraline-collectible-figurine) | Authorized product photography for the collectible | Playful “biased” / collectibles beat (not a tattoo photo) |
 
-No official theatrical promotional stills or copyrighted movie screenshots were used.
+**Not used:** cosplay photography, ParaNorman faces, generic AI “fake stills,” villain close-ups, ghost-children imagery, or Blu-ray gallery rips behind access controls.
 
-## Verified production facts (*Coraline*, LAIKA)
+## Verified production facts
 
 | Fact | Source |
 |---|---|
-| *Coraline* was the first stop-motion feature to integrate visual effects and 3D-printing / rapid-prototype technology into traditional stop-motion production. | [LAIKA Hidden Worlds — Coraline](https://www.laikahiddenworlds.com/coraline) |
-| About **6,333** 3D-printed faces were made for *Coraline*, combining into roughly **207,000** possible facial expressions (vs. a few hundred hand-sculpted faces on earlier films such as *The Nightmare Before Christmas*). | [Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-news/coraline-makers-reveal-how-they-863155/) · [LAIKA Hidden Worlds](https://www.laikahiddenworlds.com/coraline) |
-| The main Coraline puppet stands about **9.5 inches** tall; **28** Coraline puppets of varying sizes were built. | [LAIKA Hidden Worlds — Coraline](https://www.laikahiddenworlds.com/coraline) |
-| Production used **over 130 sets** across **52 stages**. | [LAIKA Hidden Worlds — Coraline](https://www.laikahiddenworlds.com/coraline) |
+| ~**6,333** 3D-printed faces; ~**207,000** expression combinations | [Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-news/coraline-makers-reveal-how-they-863155/) · [LAIKA Hidden Worlds](https://www.laikahiddenworlds.com/coraline) |
+| First stop-motion feature to integrate VFX + 3D-printing rapid prototypes | [LAIKA Hidden Worlds](https://www.laikahiddenworlds.com/coraline) |
+| **29** animators produced about **90–100 seconds** of finished film per week | [Focus Features](https://www.focusfeatures.com/article/coraline_2017_eighth-anniversary) |
+| **Over 130 sets** across **52 stages** | [LAIKA Hidden Worlds](https://www.laikahiddenworlds.com/coraline) |
+| Main Coraline puppet ~**9.5 inches**; **28** Coraline puppets of varying sizes | [LAIKA Hidden Worlds](https://www.laikahiddenworlds.com/coraline) |
 
-Primary on-slide fact used: **6,333 printed faces → ~207,000 expression combinations** (LAIKA / Hollywood Reporter).
+On-slide facts: **6,333 faces**, **~207,000 expressions**, **90–100 sec / week**.
