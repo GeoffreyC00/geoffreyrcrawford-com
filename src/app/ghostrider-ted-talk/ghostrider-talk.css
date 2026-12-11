@@ -541,3 +541,88 @@
     transform: none;
   }
 }
+
+
+/* Expanded GhostRider engineering spec sheet */
+.gr-content.is-spec-sheet {
+  max-width: min(94%, 58rem);
+}
+
+.gr-stats-secondary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.45rem, 1vw, 0.7rem);
+  margin-top: 0.85rem;
+  width: min(100%, 54rem);
+}
+
+.gr-stat-secondary {
+  padding: 0.65rem 0.7rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(240, 196, 92, 0.28);
+  background: rgba(12, 10, 8, 0.55);
+  backdrop-filter: blur(5px);
+}
+
+.gr-stat-secondary strong {
+  display: block;
+  font-family: var(--font-gr-display), ui-serif, Georgia, serif;
+  font-size: clamp(1.05rem, 2vw, 1.45rem);
+  color: var(--gr-gold);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.gr-stat-secondary span {
+  display: block;
+  margin-top: 0.28rem;
+  font-size: clamp(0.62rem, 0.95vw, 0.75rem);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gr-cream-dim);
+}
+
+.gr-history {
+  margin: 0.9rem 0 0;
+  max-width: 46rem;
+  padding: 0.7rem 0.85rem;
+  border-left: 2px solid rgba(240, 196, 92, 0.55);
+  font-size: clamp(0.78rem, 1.15vw, 0.92rem);
+  line-height: 1.4;
+  color: rgba(246, 239, 226, 0.88);
+  background: rgba(12, 10, 8, 0.35);
+}
+
+.gr-content.is-spec-sheet .gr-support {
+  max-width: 42rem;
+  font-size: clamp(0.95rem, 1.55vw, 1.2rem);
+  color: var(--gr-gold);
+  font-weight: 500;
+}
+
+@media (max-width: 800px) {
+  .gr-stats-secondary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gr-history {
+    transition: none !important;
+  }
+}
+
+
+.gr-content.is-spec-sheet .gr-stats {
+  gap: clamp(0.65rem, 1.2vw, 0.95rem);
+  margin-top: 1.2rem;
+}
+
+.gr-content.is-spec-sheet .gr-stat {
+  min-height: clamp(5.5rem, 12vh, 8rem);
+  padding: clamp(0.95rem, 2vw, 1.45rem) clamp(0.85rem, 1.8vw, 1.25rem);
+}
+
+.gr-content.is-spec-sheet .gr-stat strong {
+  font-size: clamp(1.85rem, 4.2vw, 3.2rem);
+}
